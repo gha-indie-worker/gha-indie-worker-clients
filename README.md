@@ -7,3 +7,5 @@ checking, available, or unavailable. Callers inject the transport effect;
 RxJS/RxDart cancel stale subscriptions, replay the latest state, and preserve
 typed decode failures.
 <!-- org sweep last-pusher reset PR #9 -->
+
+<!-- org sweep last-pusher reset PR #14 -->
